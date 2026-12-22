@@ -4,6 +4,7 @@
 
 - Tray icon, pause, rumble test, start with Windows
 - Russian, Ukrainian, English; light and dark theme
+- Custom language: interface translation into any language, including automatic
 - The installer includes the ViGEmBus 1.22.0 driver (BSD-3-Clause)
 
 **Download:** the latest installer is on the [Releases](https://github.com/drugoj00/adb-phon-bridge/releases/latest) page.
